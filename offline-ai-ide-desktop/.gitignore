@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Local runtime state
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Python reserved backend (later stages)
+backend/.venv/
+backend/__pycache__/
+.env

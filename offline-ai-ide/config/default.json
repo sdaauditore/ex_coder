@@ -1,0 +1,31 @@
+{
+  "app": {
+    "name": "Offline AI IDE",
+    "version": "0.1.0",
+    "offlineMode": true
+  },
+  "backend": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "logLevel": "INFO",
+    "corsOrigins": [
+      "http://127.0.0.1:5173",
+      "http://localhost:5173",
+      "tauri://localhost",
+      "http://tauri.localhost",
+      "https://tauri.localhost"
+    ]
+  },
+  "database": {
+    "engine": "sqlite",
+    "path": "data/offline_ai_ide.db"
+  },
+  "models": {
+    "defaultProvider": "ollama",
+    "ollamaBaseUrl": "http://127.0.0.1:11434"
+  },
+  "frontend": {
+    "devPort": 5173,
+    "healthPollIntervalMs": 5000
+  }
+}

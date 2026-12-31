@@ -1,0 +1,18 @@
+[package]
+name = "offline-ai-ide"
+version = "0.1.0"
+description = "Fully offline AI coding IDE desktop shell (Tauri 2)"
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "offline_ai_ide_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

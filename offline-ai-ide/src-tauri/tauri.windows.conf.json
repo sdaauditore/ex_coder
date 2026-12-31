@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "targets": ["msi", "nsis"],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "createDesktopShortcut": true,
+        "startMenuFolder": "Offline AI IDE",
+        "installerIcon": "icons/icon.ico"
+      }
+    }
+  }
+}
